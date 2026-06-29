@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3j0074/WYG/v1/juan/9
+seq: 9
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 白田雜著跋余聞寳應王予中名未識也後於同年申謙居處見其雜著數冊云得之方溪愛其淹洽因録存之予中猶前一輩人其詞往往有根柢可以傳也乾隆丁卯五月河間紀容舒記謙居言予中尚有白田草堂集推之甚至後於李根侯案上見數冊畧取讀之則詩文都非所長此老正應以實學見耳其菁華盡此數卷矣乾隆戊辰三月又記
+  hash: sha256:c32f02206bd94c180a02ab277bd71a29abe5f95096aeba568ae7f457b1afd8ac
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3j0074_WYG_009-1a, image: WYG0859/WYG0859-0779c.png}
+metadata:
+  title: 白田雜著
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:22:09.636551'
+  juan_title: 跋
+  source:
+    repository: kanripo
+    path: KR3j0074/KR3j0074_009.txt
+hash: sha256:1fb963c60872c4b24356c1b6a732e38f69e95a104d33a79bfcbdc7fb408d2e7a
